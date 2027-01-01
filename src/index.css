@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@theme {
+  --font-sans: "Bricolage Grotesque", system-ui, sans-serif;
+  --color-peach: #ff9865;
+  --color-cream: #f3eee8;
+  --color-coal: #242424;
+  --color-ink: #252525;
+  --color-leaf: #a8461c;
+}
+body { @apply bg-cream text-ink font-sans; }
+:focus-visible { outline: 3px solid var(--color-peach); outline-offset: 2px; }
+@media print { nav, button { display: none !important; } }
